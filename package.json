@@ -1,0 +1,18 @@
+{
+  "name": "comp-scraper",
+  "version": "1.0.0",
+  "description": "Stealth Puppeteer lookups for Poshmark (and similar)",
+  "type": "module",
+  "scripts": {
+    "lookup": "node src/lookup.js",
+    "lookup:headed": "HEADED=1 node src/lookup.js",
+    "batch": "node src/run-batch.js",
+    "aggregate": "node src/aggregate.js",
+    "api": "uvicorn api:app --reload --host 0.0.0.0 --port 8000 --app-dir src"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
